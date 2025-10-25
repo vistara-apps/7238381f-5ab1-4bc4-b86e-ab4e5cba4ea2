@@ -1,0 +1,14 @@
+{
+  "name": "Onchain Social Pay",
+  "description": "Onchain Social Pay is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://7238381f-5ab1-4bc4-b86e-ab4e5cba4ea2.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Onchain Social Pay",
+      "description": "Onchain Social Pay is a Base Mini App built with Zara.",
+      "url": "https://7238381f-5ab1-4bc4-b86e-ab4e5cba4ea2.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
