@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJvbmNoYWluc29jaWFscGF5LmNvbSJ9",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "1",
+    "name": "Onchain Social Pay",
+    "homeUrl": "https://onchainsocialpay.com",
+    "iconUrl": "https://onchainsocialpay.com/icon.png",
+    "splashImageUrl": "https://onchainsocialpay.com/splash.png",
+    "splashBackgroundColor": "#0052FF",
+    "webhookUrl": "https://onchainsocialpay.com/api/webhook",
+    "subtitle": "Social payments on Base",
+    "description": "Frictionless, social payments and interaction rewards on Base for Farcaster. Send tokens to friends, split bills, and earn rewards.",
+    "screenshotUrls": [
+      "https://onchainsocialpay.com/screenshot1.png",
+      "https://onchainsocialpay.com/screenshot2.png",
+      "https://onchainsocialpay.com/screenshot3.png"
+    ],
+    "primaryCategory": "social",
+    "tags": ["payments", "social", "defi", "base", "farcaster"],
+    "heroImageUrl": "https://onchainsocialpay.com/hero.png",
+    "tagline": "Pay friends instantly",
+    "ogTitle": "Onchain Social Pay",
+    "ogDescription": "Frictionless social payments on Base",
+    "ogImageUrl": "https://onchainsocialpay.com/og.png"
+  }
+}
